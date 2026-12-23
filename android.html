@@ -3,50 +3,235 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mollu Android 개인정보 처리방침 · Android Privacy Policy</title>
-<link rel="stylesheet" href="style.css">
+<title>Mollu Android 개인정보 처리방침 | Privacy Policy</title>
+<style>
+:root { color-scheme: light dark; --paper: #fff; --ink: #222329; --muted: #5c616e; --line: #d4d7de; --link: #353c9c; }
+@media (prefers-color-scheme: dark) {
+  :root { --paper: #151518; --ink: #eeeef2; --muted: #b5b7c4; --line: #464650; --link: #bfc3ff; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); background: var(--paper); font: 16px/1.8 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; overflow-wrap: anywhere; }
+main { max-width: 48rem; margin: auto; padding: 0 1.25rem 5rem; }
+:lang(ko) { word-break: keep-all; }
+a { color: var(--link); text-underline-offset: 0.18em; }
+nav { display: flex; flex-wrap: wrap; column-gap: 1.25rem; font-size: .9rem; padding: .7rem 0; border-bottom: 1px solid var(--line); }
+nav a { padding-block: .45rem; }
+section { padding-block: 2.5rem 1.5rem; }
+section + section { border-top: 1px solid var(--line); }
+h1, h2, h3 { line-height: 1.45; text-wrap: balance; }
+h1 { font-size: 1.9rem; letter-spacing: -.025em; margin: .25rem 0; }
+h2 { font-size: 1.18rem; margin: 2.35rem 0 .75rem; }
+h3 { font-size: 1rem; margin: 1.15rem 0 .25rem; }
+p, ol, ul { margin: 0 0 .7rem; }
+ol, ul { padding-inline-start: 1.45rem; }
+li + li { margin-top: .35rem; }
+.meta { color: var(--muted); font-size: .91rem; margin: 0; }
+dl { border-block: 1px solid var(--line); margin: .7rem 0; padding: .25rem 0; display: grid; grid-template-columns: minmax(7.75rem, 25%) 1fr; }
+dt, dd { padding: .5rem 0; margin: 0; }
+dt { font-weight: 600; padding-right: 1rem; }
+@media (max-width: 32rem) {
+  main { padding-inline: 1rem; }
+  section { padding-top: 1.65rem; }
+  h1 { font-size: 1.65rem; }
+  dl { display: block; }
+  dt { padding-bottom: 0; }
+  dd { padding-top: .12rem; }
+}
+@media print {
+  :root { color-scheme: light; --paper: white; --ink: black; --muted: #444; --link: black; --line: #999; }
+  body { font: 10pt/1.6 sans-serif; }
+  main { max-width: none; padding: 0; }
+  nav, .top { display: none; }
+  section + section { break-before: page; border: 0 none; }
+  h1, h2, h3, dt { break-after: avoid; }
+  dl { break-inside: avoid; }
+  p, li { orphans: 2; widows: 2; }
+}
+</style>
 </head>
 <body>
 <main>
-<nav><a href="#ko">한국어</a> · <a href="#en">English</a> · <a href="privacy.html">iPhone &amp; iPad</a></nav>
-<section id="ko" lang="ko">
-<h1>Mollu Android 개인정보 처리방침</h1>
-<p class="meta">시행일 2026년 12월 23일 · Android 0.1.0</p>
-<p>Mollu 개발자 MINSIK KIM은 앱을 운영하고 오류를 해결하기 위해 아래 정보를 처리합니다. 가입이나 광고가 없습니다. 화면과 번역할 글자는 기기에서 처리합니다.</p>
-<h2>화면 공유와 번역</h2>
-<p>직접 선택하거나 공유한 이미지, 또는 Android에서 공유를 허용한 화면의 글자를 기기에서 인식합니다. 화면 번역을 켜면 다른 앱 위에 버튼과 결과를 표시합니다. 공유 중에는 민감한 화면도 포함될 수 있습니다. 버튼이나 바로가기로 요청한 화면을 번역하고 앱이나 알림에서 공유를 종료할 수 있습니다. 녹화 파일이나 음성을 수집하지 않습니다.</p>
-<p>기기 내 자동 번역은 <a href="https://cloud.google.com/translate">Google 번역</a>을 사용합니다. 처음 사용하는 언어는 모델을 내려받아야 합니다. 원문, 번역문, 이미지와 용어집 내용은 번역을 위해 Google이나 개발자 서버로 보내지 않습니다. 용어집을 적용하면 결과가 달라질 수 있습니다.</p>
-<h2>Google 서비스</h2>
-<p>개발자에게 진단을 보내는 설정과 별개로 Google ML Kit는 진단·사용 분석과 모델 관리를 위해 감지된 언어, 출발·도착 언어, 기기와 앱 정보, 설치 식별자, 사용량과 처리 시간 등을 처리합니다. 원격 설정에 Firebase Remote Config와 Firebase Installations를 사용합니다. <a href="https://developers.google.com/ml-kit/android-data-disclosure">Google의 SDK 설명</a>과 <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a>을 참고하세요.</p>
-<h2>기기 저장과 내보내기</h2>
-<p>설정과 용어집은 기기에 둡니다. 번역 기록에는 원본과 결과 이미지, 인식한 글자와 번역이 포함됩니다. 저장 안 함, 1일, 7일, 30일, 영구 중에서 선택하고 기록 화면에서 삭제할 수 있습니다. 기록과 진단 파일은 암호화하고 Android 백업에서 제외합니다. 잠금 인증은 Android가 처리하며 앱은 생체 정보나 PIN을 받지 않습니다.</p>
-<p>직접 사진으로 저장하거나 복사·공유한 사본은 기록을 지워도 남을 수 있습니다. 읽기 기능을 사용하면 선택한 음성 합성 서비스에 텍스트가 전달되며 해당 서비스 설정에 따라 네트워크가 사용될 수 있습니다. 공유한 앱과 음성 서비스의 처리방침을 확인하세요.</p>
-<h2>개발자에게 진단 보내기</h2>
-<p>처음 안내 또는 설정 → 진단에서 켠 경우에만 보냅니다. 기본은 꺼짐입니다. 언어팩 미설치를 제외한 번역 전체 실패는 한 시간에 한 번까지, 충돌·응답 없음은 다음 실행 시 전송합니다. 앱 버전, 기기 모델·OS, 언어·번역·기록 설정, 용어집 항목 수, 최근 20건까지의 시각·이미지 크기·처리 시간·성공 여부·오류 코드와 종료 사유·시각·메모리 정보가 포함될 수 있습니다. 원문·번역문·이미지는 포함하지 않습니다.</p>
-<p>기기에 최근 번역 진단 50건과 종료 기록 10건까지 저장합니다. 동의 이전 기록이 포함될 수 있습니다. 설정 → 진단에서 전송을 끄거나 기기 기록을 지울 수 있습니다. 전송에는 HTTPS를 사용하며 미국 Cloudflare가 <a href="https://www.cloudflare.com/privacypolicy/">자사 방침</a>에 따라 IP 주소와 전송 내용을 처리합니다. 수신 서버(mollu.nyabi.me)는 요청 제한을 위해 IP를 일시 사용하며 보고 파일에 남기지 않습니다.</p>
-<p>개발자는 오류 해결에만 진단을 사용합니다. 55일이 지난 보고는 매일 삭제합니다. 복구 스냅샷에 약 30일 더 남을 수 있으며 수신 후 90일 이내에 삭제합니다. 기기에서 지워도 서버 사본은 별도입니다. 삭제 요청은 전송 시각과 기기 모델을 아래로 보내 주세요.</p>
-<h2>문의와 변경</h2>
-<p><a href="mailto:nyabi@tb.pro">nyabi@tb.pro</a> · 변경 시 이 페이지에 새 시행일과 함께 게시합니다.</p>
+<nav id="top"><a href="#ko" lang="ko">한국어</a><a href="#en" lang="en">English</a><a href="https://nyabi-gh.github.io/mollu-ios/privacy.html">iPhone &amp; iPad</a></nav>
+<section id="ko" lang="ko" aria-labelledby="title-ko">
+<p class="meta">Mollu · Android 0.1.0</p>
+<h1 id="title-ko">개인정보 처리방침</h1>
+<p class="meta">시행일 2026년 12월 24일 · Android 0.1.0</p>
+
+<p>이번 개정에서는 선택형 번역 모델의 취득·삭제와 진단 보고서의 백업 제외, 개인정보 관련 요청 절차를 안내합니다.</p>
+<h2>제1조(적용 범위)</h2>
+<p>이 방침은 Android용 Mollu(이하 “앱”)의 이용과 관련하여 처리하는 개인정보의 항목, 처리 목적 및 보유기간을 정하고, 정보주체의 권리와 그 행사 절차를 안내합니다.</p>
+<p>앱은 회원가입 없이 이용할 수 있습니다. 문자 인식과 번역은 이용자의 기기에서 이루어집니다. 화면 또는 사진의 내용, 인식한 원문, 번역문 및 용어집의 내용은 번역을 위하여 외부로 전송되지 않으며, 앱은 이들 정보를 인공지능 모델의 학습에 이용하지 않습니다.</p>
+
+<h2>제2조(기기 내 처리 항목 및 보유기간)</h2>
+<dl>
+<dt>문자 인식 및 번역</dt>
+<dd>이용자가 선택하거나 공유한 이미지 또는 화면에서 문자와 위치를 인식하여 번역문을 표시합니다. 연속 번역 시 직전 화면의 인식 결과와 변경 여부를 판단하는 데 필요한 정보를 메모리에서 재사용합니다. 화면 공유가 종료되면 해당 인식 정보는 다음 공유에 사용하지 않습니다. 반복되는 문구의 원문과 번역문은 별도의 메모리 캐시에 일시 보관할 수 있습니다.</dd>
+<dt>번역 기록</dt>
+<dd>기록을 저장하는 경우 원본 이미지, 번역 결과 이미지, 인식한 원문 및 번역문을 보관합니다. 기본 보유기간은 7일이며, 이용자는 ‘저장 안 함’, ‘1일’, ‘7일’, ‘30일’ 또는 ‘영구’를 선택할 수 있습니다. 최대 보관 건수는 ‘영구’를 선택한 경우에도 200건이며, 이를 초과하면 가장 오래된 기록부터 삭제합니다.</dd>
+<dt>이용 환경 설정</dt>
+<dd>선택한 언어, 번역 방식, 기록 보관 및 잠금 설정, 이용자가 등록한 용어와 번역문은 해당 설정을 변경하거나 항목 또는 앱 데이터를 삭제할 때까지 기기에 보관합니다.</dd>
+<dt>진단 기록</dt>
+<dd>오류의 원인 분석을 위하여 최근 번역 진단 50건과 앱 종료 기록 10건까지 기기에 저장합니다. 한도를 초과하면 오래된 기록부터 삭제합니다. 이용자는 ‘설정 → 진단’에서 기기에 보관된 기록을 삭제할 수 있습니다.</dd>
+</dl>
+
+<h2>제3조(화면 공유 및 접근 권한)</h2>
+<ol>
+<li>앱은 이용자가 Android의 화면 공유 요청을 승인한 경우에만 공유를 시작합니다. 이용자가 번역 버튼 또는 바로가기를 실행하면 해당 시점의 화면을 처리합니다. 화면에 표시된 제3자의 정보나 민감한 내용도 처리 대상에 포함될 수 있습니다. 음성을 수집하거나 화면을 동영상으로 저장하지 않습니다.</li>
+<li>‘다른 앱 위에 표시’ 권한은 번역 버튼과 결과를 표시하는 데, 알림 권한은 공유 상태와 종료 기능을 제공하는 데 사용합니다. 앱, 알림 또는 Android의 화면 공유 제어 메뉴에서 공유를 종료할 수 있습니다. 기기의 화면이 꺼지면 공유가 종료되며, 다음 공유를 시작하려면 다시 동의해야 합니다. 화면 공유를 허용하지 않아도 사진 번역을 이용할 수 있습니다.</li>
+<li>번역 기록 열람 시 본인 인증은 Android가 수행합니다. 앱은 생체정보나 기기 잠금 비밀번호를 제공받지 않습니다.</li>
+</ol>
+
+<h2>제4조(선택적 진단정보 수집·이용)</h2>
+<p>앱 오류의 원인 분석과 장애 해결을 위하여 이용자의 동의를 받아 다음 정보를 수집·이용합니다. 진단정보의 자동 전송은 기본적으로 비활성화되어 있습니다. 동의를 거부하거나 철회하더라도 번역 기능은 이용할 수 있습니다.</p>
+<dl>
+<dt>수집 항목</dt>
+<dd>앱 버전, 기기 모델, 운영체제 버전, 언어·번역 방식·다운로드·기록 보관·잠금 설정, 용어집 항목 수, 최근 번역 최대 20건의 처리 시각·입력 유형·이미지 크기·문자 영역 수·처리 시간·성공 여부·오류 코드, 앱 종료 사유·시각·메모리 사용량 및 종료 당시 프로세스 상태</dd>
+<dt>수집 시점 및 방법</dt>
+<dd>번역이 전부 실패한 경우에는 시간당 최대 1회, 앱이 비정상 종료되거나 응답하지 않은 경우에는 다음 실행 시 진단 보고서를 전송합니다. 언어팩 미설치로 인한 실패는 전송 대상에서 제외합니다. 동의 전에 기기에 저장한 진단 기록도 보고서에 포함될 수 있습니다.</dd>
+<dt>전송 대상</dt>
+<dd>진단 수신 서버(mollu.nyabi.me). 보고서에는 화면·사진, 원문, 번역문, 용어집 내용 또는 모델 파일을 포함하지 않습니다. 서버는 과도한 요청을 제한하기 위하여 IP 주소를 일시적으로 이용하며 보고서에 기록하지 않습니다.</dd>
+<dt>보유기간</dt>
+<dd>수신일로부터 55일이 지난 보고서를 매일 일괄 삭제합니다. 저장 공간이 부족하면 오래된 자동 보고서부터 더 일찍 삭제할 수 있습니다. 현재 진단 보고서는 서버의 정기 복구 스냅샷과 외부 백업에서 제외합니다. 2026년 12월 24일 저장소 분리 전에 생성된 복구 사본은 스냅샷 생성일부터 약 30일간 남을 수 있습니다. 기존 사본을 포함한 총 보유기간은 보고서 수신일부터 최대 90일입니다.</dd>
+</dl>
+<p>이용자는 최초 실행 시 또는 ‘설정 → 진단’에서 ‘진단 정보 자동 보내기’를 선택할 수 있습니다. 같은 메뉴에서 동의를 철회하면 이후의 자동 전송을 중지합니다. 기기에서 기록을 삭제하거나 전송 동의를 철회해도 이미 전송된 보고서는 별도로 보관되므로, 해당 보고서의 삭제는 제9조에 따라 요청할 수 있습니다.</p>
+
+<h2>제5조(외부 서비스의 이용 및 국외 처리)</h2>
+<h3>1. 진단정보 전송 업무의 위탁</h3>
+<p>진단 보고서의 전송과 네트워크 보호를 위하여 Cloudflare, Inc.(미국, <a href="mailto:privacyquestions@cloudflare.com">privacyquestions@cloudflare.com</a>)의 서비스를 이용합니다. 보고서를 전송할 때마다 제4조의 진단정보와 접속 IP 주소가 HTTPS를 통하여 Cloudflare의 네트워크에서 처리되며, 이 과정에서 국외 처리가 이루어질 수 있습니다. Cloudflare가 처리하는 네트워크 정보의 범위와 보유 기준은 <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare 개인정보 처리방침</a>에서 확인할 수 있습니다. 자동 전송을 거부하거나 해제하면 이 경로로 진단정보를 전송하지 않습니다. 번역 기능은 계속 이용할 수 있습니다.</p>
+<h3>2. 언어 감지 및 기본 번역 서비스</h3>
+<p>앱은 Google ML Kit를 이용하여 언어를 감지하고 기본 번역 기능(<a href="https://cloud.google.com/translate">Google 번역</a>)을 제공합니다. 처음 사용하는 언어는 언어팩 다운로드가 필요할 수 있습니다. 고품질 번역을 이용하는 경우에도 언어 감지 기능은 사용될 수 있습니다.</p>
+<p>Google은 서비스 진단, 이용 통계 분석 및 모델 관리를 위하여 기기 및 앱 정보, 설치 식별자, 감지된 언어, 번역 출발·도착 언어, 기능 이용량 및 처리 시간 등을 자동으로 수집할 수 있습니다. 이 정보는 Google 서버로 전송되며 국외에서 처리될 수 있습니다. Google의 설명에 따르면 원격 설정 진단에는 Firebase Remote Config와 Firebase Installations가 사용됩니다. 제4조의 진단정보 전송 설정은 Google의 정보 처리에 적용되지 않습니다.</p>
+<p>세부 항목과 처리 기준은 <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit 정보 공개 문서</a>, <a href="https://firebase.google.com/docs/android/play-data-disclosure">Firebase 정보 공개 문서</a> 및 <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a>에 따릅니다.</p>
+
+<h2>제6조(고품질 번역 모델의 취득 및 삭제)</h2>
+<ol>
+<li>고품질 번역은 이용자가 별도의 모델 파일을 가져오는 경우에만 활성화됩니다. 모델 파일은 앱 설치 시 제공되지 않습니다.</li>
+<li>이용자가 설정에서 다운로드를 선택하면 외부 브라우저에서 <a href="https://huggingface.co/voxnexusai/VoxNexus-MT-0.6B-GGUF">공식 배포 페이지</a>가 열립니다. 파일을 취득하는 과정에서 로그인, 약관 동의 또는 모델 제공자에 대한 계정 정보 및 연락처 제공이 요구될 수 있습니다. 해당 정보의 처리에는 <a href="https://huggingface.co/privacy">Hugging Face</a>와 <a href="https://www.voxnexus.ai/privacy">VoxNexus</a>의 개인정보 처리방침이 적용됩니다. 앱은 로그인 정보 또는 등록 내역을 제공받지 않습니다. 외부 사이트를 이용하지 않아도 기본 번역을 사용할 수 있습니다. 모델 파일을 직접 취득하거나 이용할 때에는 배포처의 이용조건을 별도로 확인해야 합니다.</li>
+<li>이용자가 모델 이용조건에 동의하고 Q4_0 GGUF 파일(약 346 MiB)을 선택하면 앱은 파일의 크기와 무결성을 확인한 후 기기 내 앱 전용 저장공간에 사본을 보관합니다. 클라우드 저장소에서 파일을 선택하면 해당 서비스가 파일을 기기로 내려받을 수 있습니다.</li>
+<li>고품질 번역을 해제하면 기본 번역 방식으로 전환되며 모델 사본은 유지됩니다. 설정에서 ‘고품질 모델 삭제’를 선택하면 앱에 보관된 사본이 삭제됩니다. 다운로드한 원본 파일과 번역 기록은 각각 파일 관리자와 앱의 기록 메뉴에서 삭제할 수 있습니다.</li>
+</ol>
+
+<h2>제7조(개인정보의 제3자 제공 및 이용자의 외부 전송)</h2>
+<p>이용자의 동의가 있거나 법령에 특별한 근거가 있는 경우를 제외하고, 수집한 개인정보를 제3자에게 제공하지 않습니다.</p>
+<p>이용자가 저장·복사·공유 기능을 실행하면 선택한 이미지 또는 문구가 사진 보관함, 클립보드 또는 공유 대상 앱으로 전달됩니다. 해당 사본은 앱의 번역 기록을 삭제한 후에도 남을 수 있습니다. 소리 내어 읽기를 이용하면 선택한 음성 합성 서비스에 문구가 전달되며, 서비스 설정에 따라 외부 서버로 전송될 수 있습니다. 전달된 정보에는 해당 서비스의 처리방침이 적용됩니다.</p>
+
+<h2>제8조(파기 절차 및 안전성 확보 조치)</h2>
+<ol>
+<li>보유기간이 끝나거나 처리 목적을 달성한 개인정보는 관계 법령에 따라 보존할 의무가 있는 경우를 제외하고 지체 없이 파기합니다. 앱은 실행 시 또는 기록을 정리할 때 보유기간이 지난 기록의 이미지와 관련 정보를 삭제합니다. 공유를 위하여 생성한 임시 파일은 생성 후 5분이 지나면 앱 실행 중 주기적으로 삭제합니다.</li>
+<li>서버에 보관된 보고서는 제4조에서 정한 기준에 따라 파일을 삭제하고, 저장소 분리 전에 생성된 복구용 스냅샷은 보존주기가 만료되면 폐기합니다.</li>
+<li>번역 기록과 진단 기록은 기기에 암호화하여 저장합니다. 해당 기록과 앱이 보관하는 고품질 모델 사본은 Android 백업 대상에서 제외합니다. 진단정보는 HTTPS로 암호화하여 전송합니다.</li>
+</ol>
+
+<h2>제9조(정보주체의 권리와 행사 방법)</h2>
+<p>이용자는 관계 법령에 따라 개인정보의 열람, 정정·삭제, 처리정지 및 동의 철회를 요구할 수 있습니다. 이용자 본인, 법정대리인 또는 위임을 받은 대리인은 제10조의 전자우편으로 권리를 행사할 수 있습니다. 본인 또는 대리권 확인에 필요한 최소한의 자료를 요청할 수 있으며, 법령에 따라 요구를 제한하거나 거절하는 경우에는 그 사유를 안내합니다.</p>
+<p>기기에만 저장된 정보는 앱에서 직접 관리할 수 있습니다. 이미 전송한 진단 보고서에 관한 요청에는 전송 일시(시간대 포함)와 기기 모델을 기재해 주시기 바랍니다. 원문, 번역문, 화면 이미지 또는 신분증 사본을 첨부할 필요가 없습니다. 제공한 정보만으로 보고서를 특정할 수 없으면 확인에 필요한 최소한의 추가 정보만 요청합니다.</p>
+
+<h2>제10조(개인정보 보호 업무 및 고충 처리)</h2>
+<dl>
+<dt>대상 서비스</dt><dd>Mollu (Android)</dd>
+<dt>문의 및 권리행사 접수처</dt><dd><a href="mailto:nyabi@tb.pro">nyabi@tb.pro</a></dd>
+</dl>
+<p>문의 시 제공한 전자우편 주소, 요청 내용과 필요한 확인 자료는 본인 확인, 요청 처리와 회신에만 이용합니다. 처리가 끝나면 받은 편지, 보낸 편지와 첨부 자료를 제8조에 따라 지체 없이 파기합니다. 법령상 보존 의무가 있는 경우에는 해당 자료만 정해진 기간 동안 분리하여 보관합니다.</p>
+<p>개인정보 침해에 관한 상담 또는 분쟁조정은 다음 기관에 신청할 수 있습니다.</p>
+<ul>
+<li><a href="https://privacy.kisa.or.kr/counsel/privacy/InfoUse.do?tab=tab1">개인정보침해 신고센터</a> (국번 없이 118)</li>
+<li><a href="https://kopico.go.kr/">개인정보 분쟁조정위원회</a> (1833-6972)</li>
+</ul>
+
+<h2>제11조(개인정보 처리방침의 변경)</h2>
+<p>이 방침을 변경하는 경우에는 변경 내용과 시행일을 이 페이지에 공지합니다. 관계 법령에 따라 별도의 고지 또는 동의가 필요한 경우에는 해당 절차를 거칩니다.</p>
+<p class="top"><a href="#top">처음으로</a></p>
 </section>
-<hr>
-<section id="en" lang="en">
-<h1>Mollu Android Privacy Policy</h1>
-<p class="meta">Effective December 23, 2026 · Android 0.1.0</p>
-<p>MINSIK KIM develops Mollu and processes the information below to run the app and resolve problems. Mollu has no accounts or ads. Image recognition and translation take place on your device.</p>
-<h2>Screen sharing and translation</h2>
-<p>Mollu reads images you choose or share, or the screen you allow Android to share. Screen translation displays a floating button and results over other apps. Shared screens may contain sensitive information. Use the button or shortcut to request a translation and end sharing in the app or notification. Mollu does not collect audio or video recordings.</p>
-<p>Automatic translations use <a href="https://cloud.google.com/translate">Google Translate</a> on your device. New languages require a model download. Images, source text, translations and glossary contents are not sent to Google or the developer for translation. Glossary entries may change the results.</p>
-<h2>Google services</h2>
-<p>Independently of the developer diagnostics switch, Google ML Kit processes detected languages, source and target languages, device and app information, installation identifiers, usage and timing metrics for diagnostics, usage analytics and model management. It uses Firebase Remote Config and Firebase Installations for remote configuration. See <a href="https://developers.google.com/ml-kit/android-data-disclosure">Google’s SDK disclosures</a> and <a href="https://policies.google.com/privacy">Google’s privacy policy</a>.</p>
-<h2>Local storage and exports</h2>
-<p>Settings and glossary entries stay on your device. History includes original and translated images, recognized text and translations. Choose Off, 1 day, 7 days, 30 days or Forever and delete entries in History. History and diagnostic files are encrypted and excluded from Android backups. Android handles authentication. Mollu does not receive your biometrics or PIN.</p>
-<p>Copies you save, copy or share may remain after you delete history. Reading aloud passes text to your chosen text-to-speech service, which may use the network depending on its configuration. Check the policies of your speech service and receiving apps.</p>
-<h2>Optional developer diagnostics</h2>
-<p>Sending is off by default. Opt in during setup or in Settings → Diagnostics. Complete translation failures, excluding missing language packs, can trigger a report at most once per hour. Crashes and app hangs are reported on a subsequent launch. Reports may contain app version, device model and OS, language, translation and history settings, glossary count, up to 20 recent events with timestamps, dimensions, timings, outcomes and error codes, and exit reasons, times and memory use. They exclude source text, translations and images.</p>
-<p>The device keeps up to 50 translation diagnostics and 10 exit records. Reports can include events from before consent. Turn off sending or clear local records in Settings → Diagnostics. Reports travel over HTTPS through Cloudflare (United States), which processes the IP address and report under its <a href="https://www.cloudflare.com/privacypolicy/">privacy policy</a>. The receiver at mollu.nyabi.me briefly uses IP addresses for rate limiting and excludes them from report files.</p>
-<p>The developer uses reports only for troubleshooting and deletes reports older than 55 days daily. Recovery snapshots may retain them for about 30 more days, up to 90 days from receipt in total. Clearing local data does not delete server copies. To request removal, email the approximate submission time and device model below.</p>
-<h2>Contact and changes</h2>
-<p><a href="mailto:nyabi@tb.pro">nyabi@tb.pro</a> · Changes will be posted here with a new effective date.</p>
+
+<section id="en" lang="en" aria-labelledby="title-en">
+<p class="meta">Mollu · Android 0.1.0</p>
+<h1 id="title-en">Privacy Policy</h1>
+<p class="meta">Effective December 24, 2026 · Android 0.1.0</p>
+
+<p>This update explains how to obtain and remove the optional model, which diagnostic reports are excluded from backups, and how to make privacy requests.</p>
+<h2>1. Scope</h2>
+<p>This policy describes the personal data processed when you use Mollu for Android (the “App”), the purposes and duration of that processing, and how to exercise your rights.</p>
+<p>You can use the App without an account. Text recognition and translation take place on your device. The App does not transmit the contents of your screen or photos, recognized text, translations or glossary entries to external servers for translation or use them to train AI models.</p>
+
+<h2>2. Data processed on your device</h2>
+<dl>
+<dt>Recognition and translation</dt>
+<dd>The App identifies text and its location in an image or screen you choose and displays the translation. To process changes between requests, it reuses the previous recognition results and features in memory. The App discards this recognition state at the end of the sharing session. A separate in-memory cache temporarily stores repeated phrases and their translations.</dd>
+<dt>Translation history</dt>
+<dd>When history is enabled, the App retains original and translated images, recognized text and translations. The default retention period is 7 days. You can choose Off, 1 day, 7 days, 30 days or Forever. History is limited to 200 entries, including when set to Forever. The oldest entries are deleted first.</dd>
+<dt>Preferences</dt>
+<dd>Language, translation mode, history and lock settings, and the words and translations you add to your glossary are retained until you change the settings, remove the entries or clear the App’s data.</dd>
+<dt>Diagnostics</dt>
+<dd>To identify errors, the App stores up to 50 recent translation events and 10 application exit records. The oldest records are deleted first. You can clear these records in Settings → Diagnostics.</dd>
+</dl>
+
+<h2>3. Screen sharing and permissions</h2>
+<ol>
+<li>Sharing starts only with your permission through Android. The App processes the current screen when you use the translation button or shortcut. The screen may include sensitive information or information about other people. The App does not collect audio or save video recordings.</li>
+<li>The permission to display over other apps allows the App to display the translation button and results. Notifications indicate when sharing is active and let you stop it. You can end sharing in the App, through the notification or using Android’s screen sharing controls. Sharing ends when the display turns off. Each new session requires your consent. Photo translation remains available if you decline screen sharing.</li>
+<li>Android authenticates access to locked history. The App does not receive your biometric data or device passcode.</li>
+</ol>
+
+<h2>4. Optional diagnostic reports</h2>
+<p>With your consent, the following data are collected to investigate errors and resolve issues. Automatic reporting is off by default. You may decline or withdraw consent without losing access to translation.</p>
+<dl>
+<dt>Data collected</dt>
+<dd>App version, device model, operating system version, language, translation mode, download preferences, history and lock settings, glossary entry count, and details of up to 20 recent translations. These details include timestamps, input type, image dimensions, number of text regions, processing times, status and error codes. Reports may also include exit reasons, times, memory use and process state at exit.</dd>
+<dt>When reports are sent</dt>
+<dd>Complete translation failures may trigger a report at most once per hour. Missing language packs are excluded. Crashes and app hangs may be reported on the next launch. Reports can include diagnostic records stored on your device before you gave consent.</dd>
+<dt>Destination</dt>
+<dd>The diagnostic server at mollu.nyabi.me receives reports. Reports exclude screen content, photos, source text, translations, glossary contents and model files. The server briefly processes IP addresses to limit requests and does not include them in report files.</dd>
+<dt>Retention</dt>
+<dd>We delete reports older than 55 days in a daily cleanup. When storage is limited, we may delete the oldest automatic reports sooner. We exclude diagnostic reports from scheduled server snapshots and offsite backups. Snapshots created before the storage change on December 24, 2026 (Korea time) may retain earlier reports for about 30 days from snapshot creation. Total retention, including these older copies, is limited to 90 days from receipt.</dd>
+</dl>
+<p>You may opt in during setup or in Settings → Diagnostics. Turning the option off stops future automatic reports. Clearing local records or withdrawing consent does not erase reports already received. To request deletion of those reports, follow section 9.</p>
+
+<h2>5. External services and international processing</h2>
+<h3>5.1 Diagnostic reporting</h3>
+<p>Cloudflare, Inc. (United States, <a href="mailto:privacyquestions@cloudflare.com">privacyquestions@cloudflare.com</a>) provides network security and transmission services. Each report travels over HTTPS. Cloudflare processes the information described in section 4 and the connecting IP address on its network. This may involve processing outside your country. The <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare privacy policy</a> describes its handling and retention of network data. Declining or turning off automatic reporting prevents further reports through this channel. You can still translate.</p>
+<h3>5.2 Language identification and default translation</h3>
+<p>The App uses Google ML Kit to identify languages and provide the default translation service (<a href="https://cloud.google.com/translate">Google Translate</a>). New languages may require a language pack download. Language identification may also be used in high-quality mode.</p>
+<p>For diagnostics, usage analytics and model management, Google may automatically collect device and app information, installation identifiers, detected languages, source and target languages, usage and processing times. These data are sent to Google servers and may be processed outside your country. Google states that it uses Firebase Remote Config and Firebase Installations for remote configuration diagnostics. Your choice under section 4 does not control Google’s processing.</p>
+<p>For details, see the <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit disclosures</a>, <a href="https://firebase.google.com/docs/android/play-data-disclosure">Firebase disclosures</a> and <a href="https://policies.google.com/privacy">Google privacy policy</a>.</p>
+
+<h2>6. Obtaining and removing the optional translation model</h2>
+<ol>
+<li>High-quality translation requires a model file that you import separately. The model is not included when you install the App.</li>
+<li>The download option opens the <a href="https://huggingface.co/voxnexusai/VoxNexus-MT-0.6B-GGUF">official distribution page</a> in an external browser. Access may require signing in, accepting terms, or sharing account and contact details with the model provider. The privacy policies of <a href="https://huggingface.co/privacy">Hugging Face</a> and <a href="https://www.voxnexus.ai/privacy">VoxNexus</a> govern this process. The App does not receive login credentials or registration details. You can use default translation without visiting the external site. Check the distributor’s terms before obtaining or using a standalone model file.</li>
+<li>After you accept the model terms and select the Q4_0 GGUF file (approximately 346 MiB), the App verifies its size and integrity and keeps a copy in private storage on your device. If you select a cloud file, the storage provider may download it to your device.</li>
+<li>Turning off high-quality translation restores the default translator and retains the copy. “Delete high-quality model” in Settings removes only the App’s copy. You can remove the original download in your file manager and translation records in History.</li>
+</ol>
+
+<h2>7. Disclosures and transfers you initiate</h2>
+<p>Personal data collected under this policy are not disclosed to third parties without your consent unless permitted or required by law.</p>
+<p>When you save, copy or share an image or text, the selected content is sent to your photo library, clipboard or chosen app. Copies may remain after you delete translation history. Reading aloud sends text to your chosen speech service, which may transmit it to external servers depending on its settings. The receiving service’s policy applies to that processing.</p>
+
+<h2>8. Deletion and safeguards</h2>
+<ol>
+<li>Personal data are deleted without undue delay when the retention period ends or the purpose has been fulfilled, unless retention is required by law. The App removes expired history images and related data at startup or during history maintenance. While running, it periodically removes temporary sharing files once they are 5 minutes old.</li>
+<li>Report files are deleted according to section 4. Snapshots made before the storage change expire at the end of their retention cycle.</li>
+<li>Translation history and diagnostic records are encrypted on the device. These records and the private model copy are excluded from Android backups. Diagnostic reports are encrypted in transit using HTTPS.</li>
+</ol>
+
+<h2>9. Your rights</h2>
+<p>Subject to applicable law, you may request access, correction, deletion or suspension of processing and withdraw consent. You, your legal representative or an authorized agent may submit requests by email to the address in section 10. We may ask for the minimum information needed to verify identity or authority. We will explain any legal grounds for restricting or refusing a request.</p>
+<p>You can manage data held only on your device in the App. To locate a report already sent, please provide the approximate date, time, time zone and device model. Do not attach screen images, source text, translations or copies of identity documents. If we cannot locate the report, we will ask only for the additional details needed to identify it.</p>
+
+<h2>10. Privacy inquiries and complaints</h2>
+<dl>
+<dt>Service</dt><dd>Mollu for Android</dd>
+<dt>Privacy requests</dt><dd><a href="mailto:nyabi@tb.pro">nyabi@tb.pro</a></dd>
+</dl>
+<p>We use your email address, request and necessary verification materials only to verify identity, handle your request and reply. Once the request is resolved, we promptly delete incoming and outgoing messages and attachments under section 8. Where retention is required by law, we keep only the required materials separately for the prescribed period.</p>
+<p>For advice or dispute resolution in the Republic of Korea, you may also contact the following organizations.</p>
+<ul>
+<li><a href="https://privacy.kisa.or.kr/counsel/privacy/InfoUse.do?tab=tab1">KISA Privacy Infringement Report Center</a> (118)</li>
+<li><a href="https://kopico.go.kr/">Personal Information Dispute Mediation Committee</a> (1833-6972)</li>
+</ul>
+
+<h2>11. Changes to this policy</h2>
+<p>Any changes will be posted on this page with their effective date. We will provide separate notice or seek consent where required by applicable law.</p>
+<p class="top"><a href="#top">Back to top</a></p>
 </section>
 </main>
 </body>
