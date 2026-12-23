@@ -3,99 +3,227 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mollu 개인정보 처리방침 · Privacy Policy</title>
-<link rel="stylesheet" href="style.css">
+<title>Mollu iOS 개인정보 처리방침 | Privacy Policy</title>
+<style>
+:root { color-scheme: light dark; --paper: #fff; --ink: #222329; --muted: #5c616e; --line: #d4d7de; --link: #353c9c; }
+@media (prefers-color-scheme: dark) {
+  :root { --paper: #151518; --ink: #eeeef2; --muted: #b5b7c4; --line: #464650; --link: #bfc3ff; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); background: var(--paper); font: 16px/1.8 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; overflow-wrap: anywhere; }
+main { max-width: 48rem; margin: auto; padding: 0 1.25rem 5rem; }
+:lang(ko) { word-break: keep-all; }
+a { color: var(--link); text-underline-offset: 0.18em; }
+nav { display: flex; flex-wrap: wrap; column-gap: 1.25rem; font-size: .9rem; padding: .7rem 0; border-bottom: 1px solid var(--line); }
+nav a { padding-block: .45rem; }
+section { padding-block: 2.5rem 1.5rem; }
+section + section { border-top: 1px solid var(--line); }
+h1, h2, h3 { line-height: 1.45; text-wrap: balance; }
+h1 { font-size: 1.9rem; letter-spacing: -.025em; margin: .25rem 0; }
+h2 { font-size: 1.18rem; margin: 2.35rem 0 .75rem; }
+h3 { font-size: 1rem; margin: 1.15rem 0 .25rem; }
+p, ol, ul { margin: 0 0 .7rem; }
+ol, ul { padding-inline-start: 1.45rem; }
+li + li { margin-top: .35rem; }
+.meta { color: var(--muted); font-size: .91rem; margin: 0; }
+dl { border-block: 1px solid var(--line); margin: .7rem 0; padding: .25rem 0; display: grid; grid-template-columns: minmax(7.75rem, 25%) 1fr; }
+dt, dd { padding: .5rem 0; margin: 0; }
+dt { font-weight: 600; padding-right: 1rem; }
+@media (max-width: 32rem) {
+  main { padding-inline: 1rem; }
+  section { padding-top: 1.65rem; }
+  h1 { font-size: 1.65rem; }
+  dl { display: block; }
+  dt { padding-bottom: 0; }
+  dd { padding-top: .12rem; }
+}
+@media print {
+  :root { color-scheme: light; --paper: white; --ink: black; --muted: #444; --link: black; --line: #999; }
+  body { font: 10pt/1.6 sans-serif; }
+  main { max-width: none; padding: 0; }
+  nav, .top { display: none; }
+  section + section { break-before: page; border: 0 none; }
+  h1, h2, h3, dt { break-after: avoid; }
+  dl { break-inside: avoid; }
+  p, li { orphans: 2; widows: 2; }
+}
+</style>
 </head>
 <body>
 <main>
-<nav><a href="./">Mollu</a> · <a href="#ko">한국어</a> · <a href="#en">English</a> · <a href="terms.html">이용약관 · Terms</a></nav>
+<nav id="top"><a href="./">Mollu</a><a href="#ko" lang="ko">한국어</a><a href="#en" lang="en">English</a><a href="android.html">Android</a><a href="terms.html">이용약관 · Terms</a></nav>
+<section id="ko" lang="ko" aria-labelledby="title-ko">
+<p class="meta">Mollu · iPhone 및 iPad · 1.2.5부터 적용</p>
+<h1 id="title-ko">개인정보 처리방침</h1>
+<p class="meta">시행일 2026년 12월 24일 · <a href="privacy-1.2.4.html#ko">1.2.4 이하 버전 안내</a></p>
+<p>이번 개정에서는 진단 보고서의 백업 제외와 기존 복구 사본의 보유기간을 안내합니다.</p>
 
-<section id="ko" lang="ko">
-<h1>개인정보 처리방침</h1>
-<p class="meta">1.2.5부터 적용 · 시행일 2026년 12월 24일 · <a href="privacy-1.2.4.html#ko">1.2.4 이하 버전 안내</a></p>
+<h2>제1조(적용 범위)</h2>
+<p>이 방침은 iPhone 및 iPad용 Mollu(이하 “앱”)에 적용됩니다. 앱은 회원 가입 없이 이용할 수 있으며 광고, 이용 행태 분석 또는 추적 도구를 사용하지 않습니다.</p>
+<p>문자 인식과 번역은 기기에서 이루어집니다. 이용자가 제4조의 진단정보 자동 전송을 켜지 않으면 앱은 개발자에게 정보를 보내지 않습니다. 번역을 위해 이미지나 원문, 번역문을 외부 서버로 전송하지 않습니다.</p>
 
-<p>Mollu(이하 “앱”)는 스크린샷, 사진, 카메라로 찍은 장면 속 글자를 인식해 번역하는 iPhone·iPad 앱입니다. 앱은 회원 가입이 없고, 광고·분석·추적 도구를 쓰지 않습니다. <strong>사용자가 진단 정보 자동 보내기를 켠 경우를 제외하면, 개발자는 사용자의 정보를 수집하거나 전달받지 않습니다.</strong></p>
+<h2>제2조(기기 내 처리 항목 및 보유기간)</h2>
+<dl>
+<dt>문자 인식 및 번역</dt>
+<dd>단축어로 전달한 스크린샷, 선택한 사진 또는 카메라로 촬영한 이미지에서 PP-OCR로 글자를 인식합니다. 일부 언어에는 Apple Vision을 사용합니다. Apple의 기기 내 번역 기능(Translation)으로 번역한 결과를 원문 위치에 표시합니다.</dd>
+<dt>번역 기록</dt>
+<dd>기록을 켜면 원본과 번역 이미지, 인식한 원문과 번역문을 기기에 저장합니다. 기본 보관 기간은 7일입니다. 설정에서 ‘저장 안 함’, ‘1일’, ‘7일’, ‘30일’ 또는 ‘영구’를 선택할 수 있습니다. ‘영구’로 설정해도 최대 200건까지 보관하며 한도를 넘으면 가장 오래된 기록부터 삭제합니다.</dd>
+<dt>이용 환경 설정</dt>
+<dd>번역 언어, 기록 보관 및 잠금 설정, 용어집에 등록한 원문과 번역문을 기기에 저장합니다. 설정을 바꾸거나 등록한 항목을 삭제할 수 있습니다.</dd>
+<dt>진단 기록</dt>
+<dd>최근 번역 진단 50건과 운영체제에서 전달한 진단 파일 10개까지 기기에 저장합니다. ‘설정 → 진단 → 진단 기록 지우기’에서 삭제할 수 있습니다.</dd>
+</dl>
 
-<h2>1. 기기 안에서 처리하는 정보</h2>
+<h2>제3조(입력 방식 및 접근 권한)</h2>
+<ol>
+<li>단축어를 실행하면 단축어에서 앱으로 전달한 스크린샷을 번역합니다.</li>
+<li>‘카메라로 번역’ 화면을 열었을 때만 카메라를 사용합니다. 셔터를 누른 사진 한 장을 번역하며 동영상이나 음성을 녹화하지 않습니다. 촬영한 사진은 사진 보관함에 자동으로 저장되지 않으며, 번역 기록을 켠 경우에만 기록에 남습니다.</li>
+<li>사진 선택기를 통해 이용자가 고른 사진만 전달받습니다. 사진 보관함 전체를 읽지 않습니다. 사진 보관함에 추가하는 권한은 제7조의 저장 기능에 사용합니다.</li>
+<li>기록 잠금을 켜면 운영체제가 Face ID 등으로 본인을 인증합니다. 앱은 생체정보를 제공받지 않습니다.</li>
+</ol>
+
+<h2>제4조(선택적 진단정보 수집·이용)</h2>
+<p>진단정보는 오류 분석과 문제 해결에만 사용합니다. 자동 전송은 기본적으로 꺼져 있으며 동의하지 않아도 번역 기능을 이용할 수 있습니다.</p>
+<dl>
+<dt>수집 항목</dt>
+<dd>앱 버전, 기기 모델, 운영체제 버전, 선호 언어(최대 3개), 앱 표시 언어, 번역 방식과 대상 언어, 인식 언어 설정, 기록 보관 기간과 잠금 여부, 용어집 항목 수를 포함합니다. 최근 번역 최대 20건의 시각·성공 여부·소요 시간·오류 코드·실행 경로·이미지 크기·발열 상태·저전력 모드 여부와 충돌·멈춤 진단 파일(MetricKit, 보고서당 합계 최대 1 MiB)이 포함될 수 있습니다.</dd>
+<dt>전송 시점</dt>
+<dd>언어팩 미설치를 제외하고 번역이 전부 실패하면 시간당 최대 한 번 전송합니다. 운영체제가 충돌 또는 멈춤 진단을 전달할 때에도 전송합니다. 동의 전 기기에 저장된 진단 기록이 포함될 수 있습니다.</dd>
+<dt>전송 대상</dt>
+<dd>진단 수신 서버(mollu.nyabi.me)로 전송합니다. 원문, 번역문, 이미지와 API 키는 보내지 않습니다. 수신 서버는 요청 횟수 제한을 위해 IP 주소를 메모리에서 잠시 사용하며 보고서에 기록하지 않습니다.</dd>
+<dt>보유기간</dt>
+<dd>수신일로부터 55일이 지난 보고서를 매일 일괄 삭제합니다. 저장 공간이 부족하면 오래된 자동 보고서부터 더 일찍 삭제할 수 있습니다. 현재 진단 보고서는 서버의 정기 복구 스냅샷과 외부 백업에서 제외합니다. 2026년 12월 24일 저장소 분리 전에 생성된 복구 사본은 스냅샷 생성일부터 약 30일간 남을 수 있습니다. 기존 사본을 포함한 총 보유기간은 보고서 수신일부터 최대 90일입니다.</dd>
+</dl>
+<p>이용자는 최초 실행 시 또는 ‘설정 → 진단’에서 ‘진단 정보 자동 보내기’를 선택할 수 있습니다. 같은 메뉴에서 동의를 철회하면 이후의 자동 전송을 중지합니다. 기기에서 기록을 삭제하거나 전송 동의를 철회해도 이미 전송된 보고서는 별도로 보관되므로, 해당 보고서의 삭제는 제9조에 따라 요청할 수 있습니다.</p>
+
+<h2>제5조(외부 서비스의 이용 및 국외 처리)</h2>
+<h3>1. 진단정보 전송 업무의 위탁</h3>
+<p>진단 보고서의 전송과 네트워크 보호를 위하여 Cloudflare, Inc.(미국, <a href="mailto:privacyquestions@cloudflare.com">privacyquestions@cloudflare.com</a>)의 서비스를 이용합니다. 보고서를 전송할 때마다 제4조의 진단정보와 접속 IP 주소가 HTTPS를 통하여 Cloudflare의 네트워크에서 처리되며, 이 과정에서 국외 처리가 이루어질 수 있습니다. Cloudflare가 처리하는 네트워크 정보의 범위와 보유 기준은 <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare 개인정보 처리방침</a>에서 확인할 수 있습니다. 자동 전송을 거부하거나 해제하면 이 경로로 진단정보를 전송하지 않습니다. 번역 기능은 계속 이용할 수 있습니다.</p>
+<h3>2. Apple 번역 언어팩</h3>
+<p>필요한 언어팩은 운영체제가 Apple 서버에서 내려받습니다. 이 과정에는 <a href="https://www.apple.com/legal/privacy/">Apple 개인정보 처리방침</a>이 적용됩니다.</p>
+
+<h2>제6조(이전 버전의 API 키 삭제)</h2>
+<p>1.2.5부터 앱을 실행할 때 이전 버전이 키체인에 저장한 API 키를 삭제합니다. 기기가 잠겨 삭제할 수 없으면 이후 실행 시 다시 시도합니다.</p>
+
+<h2>제7조(저장·공유 및 소리 내어 읽기)</h2>
+<p>공유 메뉴에서 저장을 선택하면 번역 이미지를 사진 보관함에 추가합니다. 원본과 함께 저장하면 원본도 추가합니다. 이용자가 다른 앱으로 공유하거나 별도로 저장한 사본은 번역 기록을 삭제해도 남을 수 있습니다.</p>
+<p>번역문 목록에서 읽기를 선택하면 운영체제의 기기 내 음성 합성으로 문구를 읽습니다.</p>
+
+<h2>제8조(파기 절차 및 보호 조치)</h2>
+<ol>
+<li>보관 기간이 지난 번역 기록은 자동으로 삭제합니다. ‘설정 → 번역 기록 → 기록 모두 삭제’에서 직접 지울 수도 있습니다. 번역 기록은 iCloud 백업에서 제외합니다.</li>
+<li>수신한 진단정보는 문제가 해결되면 지체 없이 삭제합니다. 보유기간과 기존 복구 사본의 만료는 제4조에 따릅니다.</li>
+<li>앱은 아동을 대상으로 하지 않으며 아동의 개인정보를 수집하지 않습니다.</li>
+</ol>
+
+<h2>제9조(정보주체의 권리와 행사 방법)</h2>
+<p>이용자는 관계 법령에 따라 개인정보의 열람, 정정·삭제, 처리정지 및 동의 철회를 요구할 수 있습니다. 이용자 본인, 법정대리인 또는 위임을 받은 대리인은 제10조의 전자우편으로 권리를 행사할 수 있습니다. 본인 또는 대리권 확인에 필요한 최소한의 자료를 요청할 수 있으며, 법령에 따라 요구를 제한하거나 거절하는 경우에는 그 사유를 안내합니다.</p>
+<p>기기에만 저장된 정보는 앱에서 직접 관리할 수 있습니다. 이미 전송한 진단 보고서에 관한 요청에는 전송 일시(시간대 포함)와 기기 모델을 기재해 주시기 바랍니다. 이전 버전에서 받은 보고 번호로도 요청할 수 있습니다. 원문, 번역문, 화면 이미지 또는 신분증 사본을 첨부할 필요가 없습니다. 제공한 정보만으로 보고서를 특정할 수 없으면 확인에 필요한 최소한의 추가 정보만 요청합니다.</p>
+
+<h2>제10조(개인정보 보호 업무 및 고충 처리)</h2>
+<dl>
+<dt>대상 서비스</dt><dd>Mollu (iOS 및 iPadOS)</dd>
+<dt>문의 및 권리행사 접수처</dt><dd><a href="mailto:nyabi@tb.pro">nyabi@tb.pro</a></dd>
+</dl>
+<p>문의 시 제공한 전자우편 주소, 요청 내용과 필요한 확인 자료는 본인 확인, 요청 처리와 회신에만 이용합니다. 처리가 끝나면 받은 편지, 보낸 편지와 첨부 자료를 제8조에 따라 지체 없이 파기합니다. 법령상 보존 의무가 있는 경우에는 해당 자료만 정해진 기간 동안 분리하여 보관합니다.</p>
+<p>개인정보 침해에 관한 상담 또는 분쟁조정은 다음 기관에 신청할 수 있습니다.</p>
 <ul>
-<li><strong>스크린샷, 사진, 카메라</strong>: 단축어로 전달받은 스크린샷, 사용자가 고른 사진, 앱의 “카메라로 번역”으로 찍은 사진에서 앱에 들어 있는 기기 내 문자 인식 모델(PP-OCR, 일부 언어는 Apple의 Vision)로 글자를 읽고, Apple의 기기 내 번역(Translation)으로 번역합니다. 이 과정은 기기 안에서 이루어집니다. 카메라로 찍은 사진은 사진 보관함에 저장되지 않으며, 번역 기록을 켠 경우에만 아래 번역 기록에 함께 보관됩니다.</li>
-<li><strong>소리 내어 읽기</strong>: 번역문 목록에서 읽기를 누르면 iOS의 기기 내 음성 합성으로 읽습니다.</li>
-<li><strong>번역 기록</strong>: 번역한 화면(번역 이미지, 원본 이미지, 인식한 글자와 번역문)은 사용자가 정한 기간 동안만 기기에 저장됩니다. 기본 보관 기간은 7일이며, 설정에서 저장 안 함 / 1일 / 7일 / 30일 / 영구 중에서 고를 수 있습니다. 기간이 지나면 자동으로 지워지고, 언제든 직접 지울 수 있습니다. 기록은 최대 200개까지 보관되며, 넘으면 오래된 기록부터 지워집니다(영구 포함). 번역 기록은 iCloud 백업에서 제외됩니다.</li>
-<li><strong>설정</strong>: 번역 언어, 용어집(사용자가 등록한 원문과 번역) 등 앱 설정은 기기에 저장됩니다.</li>
+<li><a href="https://privacy.kisa.or.kr/counsel/privacy/InfoUse.do?tab=tab1">개인정보침해 신고센터</a> (국번 없이 118)</li>
+<li><a href="https://kopico.go.kr/">개인정보 분쟁조정위원회</a> (1833-6972)</li>
 </ul>
 
-<h2>2. 외부로 전송되는 정보 (선택 기능)</h2>
-<p><strong>진단 정보 자동 보내기</strong>는 기본적으로 꺼져 있습니다. 처음 안내 또는 설정 → 진단에서 켜면 번역이 전부 실패했을 때(언어팩 미설치 제외, 한 시간에 최대 한 번)와 iOS가 충돌·멈춤 진단을 전달할 때 개발자의 서버(mollu.nyabi.me)로 진단 정보를 보냅니다. 설정 → 진단에서 언제든 끌 수 있습니다.</p>
-<p>기기에는 최근 번역의 진단 기록 50건과 iOS 진단 파일 10개까지 저장합니다. 자동 전송을 켜면 그전에 저장된 기록도 포함될 수 있습니다. 설정 → 진단 → 진단 기록 지우기에서 기기에 저장된 진단 정보를 삭제할 수 있습니다.</p>
-<p>전송 항목은 앱 버전, 기기 모델, iOS 버전, 언어·번역·기록 설정(보관 기간, 잠금 여부, 용어집 항목 수), 최근 번역 최대 20건의 진단 요약(시각, 성공 여부, 소요 시간, 오류 코드, 실행 경로, 이미지 크기, 발열 상태와 저전력 모드 여부), iOS 진단 파일(MetricKit, 파일 합계 최대 1MiB)입니다. 원문, 번역문, 이미지와 API 키는 보내지 않습니다.</p>
-<p>진단 정보는 Cloudflare, Inc.(미국)의 네트워크를 거쳐 전달됩니다. Cloudflare는 전달하는 동안 진단 정보와 IP 주소를 <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare 개인정보 처리방침</a>에 따라 처리합니다. 수신 서버는 요청 횟수를 제한하기 위해 IP 주소를 메모리에서 잠시 사용하고 진단 파일에는 저장하지 않습니다.</p>
-<p>진단 정보는 문제 해결에만 사용하고 해결 후 지체 없이 삭제합니다. 서버는 수신일부터 55일이 지난 기록을 매일 삭제합니다. 현재 진단 보고서는 서버의 정기 복구 스냅샷과 외부 백업에서 제외합니다. 2026년 12월 24일 저장소 분리 전에 생성된 복구 사본은 스냅샷 생성일부터 약 30일간 남을 수 있습니다. 기존 사본을 포함한 총 보유기간은 보고서 수신일부터 최대 90일입니다. 이미 보낸 진단 정보의 삭제를 원하면 아래 이메일로 대략적인 전송 날짜와 시각, 기기 모델을 알려 주세요. 이전 버전에서 받은 보고 번호가 있다면 그 번호로도 요청할 수 있습니다.</p>
-<p>Apple 번역 언어팩은 iOS가 Apple 서버에서 내려받으며, 이는 <a href="https://www.apple.com/legal/privacy/">Apple 개인정보 처리방침</a>을 따릅니다.</p>
+<p>일반적인 오류는 <a href="https://github.com/nyabi-gh/mollu-ios/issues">GitHub Issues</a>에도 남길 수 있습니다. 공개 게시물에 개인정보나 진단 보고서를 올리지 마세요.</p>
 
-<h2>3. 권한</h2>
-<ul>
-<li><strong>카메라</strong>: “카메라로 번역” 화면을 열었을 때만 카메라를 켜고, 셔터를 누른 사진 한 장만 번역에 씁니다. 동영상과 소리는 녹화하지 않습니다.</li>
-<li><strong>사진 선택</strong>: 사용자가 고른 사진만 앱에 전달됩니다. 앱은 사진 보관함 전체를 읽지 않습니다.</li>
-<li><strong>사진 보관함에 추가</strong>: 사용자가 공유 메뉴에서 저장을 고를 때만 번역 이미지를(원본과 함께 저장을 고르면 원본 이미지도) 저장합니다.</li>
-<li><strong>Face ID</strong>: 번역 기록 잠금을 켠 경우 iOS가 인증을 처리하며, 앱은 생체 정보에 접근하지 않습니다.</li>
-</ul>
-
-<h2>4. 보관과 삭제</h2>
-<p>기기에 저장한 번역 기록은 설정 → 번역 기록 → 기록 모두 삭제에서 지울 수 있습니다. 1.2.5부터 앱을 실행하면 이전 버전이 키체인에 저장한 API 키를 삭제합니다. 기기가 잠겨 삭제하지 못한 경우 다음 실행 때 다시 시도합니다.</p>
-
-<h2>5. 아동</h2>
-<p>앱은 아동을 대상으로 하지 않으며, 아동의 개인정보를 수집하지 않습니다.</p>
-
-<h2>6. 변경</h2>
-<p>이 방침이 바뀌면 이 페이지에 새 시행일과 함께 게시합니다.</p>
-
-<h2>7. 문의</h2>
-<p>개인정보 관련 문의는 <a href="mailto:nyabi@tb.pro">nyabi@tb.pro</a> 또는 <a href="https://github.com/nyabi-gh/mollu-ios/issues">GitHub Issues</a>로 보내 주세요.</p>
+<h2>제11조(개인정보 처리방침의 변경)</h2>
+<p>이 방침을 변경하는 경우에는 변경 내용과 시행일을 이 페이지에 공지합니다. 관계 법령에 따라 별도의 고지 또는 동의가 필요한 경우에는 해당 절차를 거칩니다.</p>
+<p class="top"><a href="#top">처음으로</a></p>
 </section>
 
-<hr>
+<section id="en" lang="en" aria-labelledby="title-en">
+<p class="meta">Mollu · iPhone and iPad · Version 1.2.5 onward</p>
+<h1 id="title-en">Privacy Policy</h1>
+<p class="meta">Effective December 24, 2026 · <a href="privacy-1.2.4.html#en">Version 1.2.4 and earlier</a></p>
+<p>This update explains which diagnostic reports are excluded from backups and how long earlier recovery copies may remain.</p>
 
-<section id="en" lang="en">
-<h1>Privacy Policy</h1>
-<p class="meta">Version 1.2.5 onward · Effective December 24, 2026 · <a href="privacy-1.2.4.html#en">Version 1.2.4 and earlier</a></p>
+<h2>1. Scope</h2>
+<p>This policy covers Mollu for iPhone and iPad (the “App”). The App requires no account and uses no advertising, usage analytics or tracking tools.</p>
+<p>Text recognition and translation run on your device. The App sends no information to the developer unless you turn on automatic diagnostics under section 4. Images, source text and translations are not sent to external servers for translation.</p>
 
-<p>Mollu (“the app”) is an iPhone and iPad app that recognizes and translates text in screenshots, photos, and scenes you capture with the camera. The app has no accounts and no advertising, analytics, or tracking tools. <strong>Except for diagnostics you choose to send automatically, the developer does not collect or receive your information.</strong></p>
+<h2>2. Data processed on your device</h2>
+<dl>
+<dt>Recognition and translation</dt>
+<dd>The App reads screenshots passed through Shortcuts, photos you select and pictures you take in the App. It uses PP-OCR and, for some languages, Apple Vision. Apple’s on-device Translation framework translates the text for display in its original position.</dd>
+<dt>Translation history</dt>
+<dd>When enabled, history stores the original and translated images, recognized text and translations on your device. The default is 7 days. You can disable history or choose 1 day, 7 days, 30 days or indefinite retention. Even with indefinite retention, the App keeps up to 200 entries and deletes the oldest first.</dd>
+<dt>Preferences</dt>
+<dd>Your language, history and lock settings and the source and translated terms in your glossary stay on your device. You can change these settings or delete entries.</dd>
+<dt>Diagnostic records</dt>
+<dd>The device stores up to 50 recent translation diagnostics and 10 system diagnostic files. You can remove them in Settings → Diagnostics → Delete Diagnostic Data.</dd>
+</dl>
 
-<h2>1. Information processed on your device</h2>
+<h2>3. Input methods and permissions</h2>
+<ol>
+<li>When you run a shortcut, the App translates the screenshot that Shortcuts passes to it.</li>
+<li>The camera is active only on the camera translation screen. The App translates the single photo you take when you tap the shutter. It records no video or audio. The photo is not automatically saved to Photos and is kept in the App only if history is on.</li>
+<li>The photo picker passes only the images you select. The App does not read your entire library. Adding images to Photos requires the save action in section 7.</li>
+<li>If you lock history, the operating system authenticates you using Face ID or another system method. The App does not receive biometric data.</li>
+</ol>
+
+<h2>4. Optional diagnostic reports</h2>
+<p>We use diagnostic reports only to investigate and resolve problems. Automatic reporting is off by default. You can translate without opting in.</p>
+<dl>
+<dt>Information included</dt>
+<dd>Reports include the app version, device model, operating system version, up to three preferred languages, interface language, translation engine, target language, recognition language setting, history retention and lock settings, and glossary entry count. They may include summaries of up to 20 recent translations (time, outcome, duration, error codes, launch method, image dimensions, thermal state and Low Power Mode) and crash or hang diagnostics from MetricKit (up to 1 MiB of files per report).</dd>
+<dt>When reports are sent</dt>
+<dd>Complete translation failures may trigger a report at most once an hour, except when a language pack is missing. The App also sends reports when the system delivers crash or hang diagnostics. Reports may include records saved before you opted in.</dd>
+<dt>Destination</dt>
+<dd>Reports go to mollu.nyabi.me. They exclude source text, translations, images and API keys. The receiving server holds the IP address briefly in memory to limit requests and does not save it in reports.</dd>
+<dt>Retention</dt>
+<dd>We delete reports older than 55 days in a daily cleanup. When storage is limited, we may delete the oldest automatic reports sooner. We exclude diagnostic reports from scheduled server snapshots and offsite backups. Snapshots created before the storage change on December 24, 2026 (Korea time) may retain earlier reports for about 30 days from snapshot creation. Total retention, including these older copies, is limited to 90 days from receipt.</dd>
+</dl>
+<p>You can enable “Send Diagnostics Automatically” during setup or in Settings → Diagnostics. Turning the option off stops future automatic reports. Clearing local records or withdrawing consent does not erase reports already received. To request deletion of those reports, follow section 9.</p>
+
+<h2>5. External services and international processing</h2>
+<h3>5.1 Diagnostic reporting</h3>
+<p>Cloudflare, Inc. (United States, <a href="mailto:privacyquestions@cloudflare.com">privacyquestions@cloudflare.com</a>) provides network security and transmission services. Each report travels over HTTPS. Cloudflare processes the information described in section 4 and the connecting IP address on its network. This may involve processing outside your country. The <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare privacy policy</a> describes its handling and retention of network data. Declining or turning off automatic reporting prevents further reports through this channel. You can still translate.</p>
+<h3>5.2 Apple language packs</h3>
+<p>The operating system downloads any required language packs from Apple’s servers under <a href="https://www.apple.com/legal/privacy/">Apple’s Privacy Policy</a>.</p>
+
+<h2>6. Removal of API keys from earlier versions</h2>
+<p>Starting with version 1.2.5, the App deletes API keys saved in the Keychain by earlier versions when it launches. If the device is locked and deletion fails, the App tries again on a later launch.</p>
+
+<h2>7. Saving, sharing and reading aloud</h2>
+<p>When you choose to save from the share sheet, the App adds the translated image to Photos. You can also choose to save the original alongside it. Copies you save or share with another app may remain after you delete history.</p>
+<p>When you select the read-aloud option in the translation list, the operating system uses on-device speech synthesis.</p>
+
+<h2>8. Deletion and safeguards</h2>
+<ol>
+<li>Expired history entries are automatically deleted. You can also delete them in Settings → History → Delete All History. Translation history is excluded from iCloud backups.</li>
+<li>We promptly delete diagnostic information once the problem is resolved. Section 4 describes retention limits and expiry of older recovery copies.</li>
+<li>The App is not directed to children and does not collect children’s personal information.</li>
+</ol>
+
+<h2>9. Your rights</h2>
+<p>Subject to applicable law, you may request access, correction, deletion or suspension of processing and withdraw consent. You, your legal representative or an authorized agent may submit requests by email to the address in section 10. We may ask for the minimum information needed to verify identity or authority. We will explain any legal grounds for restricting or refusing a request.</p>
+<p>You can manage data held only on your device in the App. To locate a report already sent, please provide the approximate date, time, time zone and device model. You can also use a report number from an earlier version. Do not attach screen images, source text, translations or copies of identity documents. If we cannot locate the report, we will ask only for the additional details needed to identify it.</p>
+
+<h2>10. Privacy inquiries and complaints</h2>
+<dl>
+<dt>Service</dt><dd>Mollu for iOS and iPadOS</dd>
+<dt>Privacy requests</dt><dd><a href="mailto:nyabi@tb.pro">nyabi@tb.pro</a></dd>
+</dl>
+<p>We use your email address, request and necessary verification materials only to verify identity, handle your request and reply. Once the request is resolved, we promptly delete incoming and outgoing messages and attachments under section 8. Where retention is required by law, we keep only the required materials separately for the prescribed period.</p>
+<p>For advice or dispute resolution in the Republic of Korea, you may also contact the following organizations.</p>
 <ul>
-<li><strong>Screenshots, photos, and camera</strong>: Text in a screenshot passed from Shortcuts, a photo you pick, or a photo taken with the app’s “Translate with Camera” is read with the on-device text recognition model built into the app (PP-OCR, or Apple’s Vision for some languages) and translated with Apple’s on-device Translation framework. This happens on your device. Camera photos are not saved to your photo library; they are kept in your translation history only if history is turned on.</li>
-<li><strong>Read Aloud</strong>: when you tap Read Aloud in the translation list, iOS’s on-device speech synthesis reads the text.</li>
-<li><strong>Translation history</strong>: Translated screens (translated image, original image, recognized text and translations) are kept on your device only for the period you choose. The default is 7 days; you can choose Off, 1 day, 7 days, 30 days, or Forever in Settings. Expired items are deleted automatically, and you can delete them at any time. Up to 200 items are kept (including with Forever); beyond that, the oldest are deleted first. History is excluded from iCloud backups.</li>
-<li><strong>Settings</strong>: App settings such as the target language and glossary (terms and translations you add) are stored on your device.</li>
+<li><a href="https://privacy.kisa.or.kr/counsel/privacy/InfoUse.do?tab=tab1">KISA Privacy Infringement Report Center</a> (118)</li>
+<li><a href="https://kopico.go.kr/">Personal Information Dispute Mediation Committee</a> (1833-6972)</li>
 </ul>
 
-<h2>2. Information sent off your device (optional)</h2>
-<p>The <strong>Send Diagnostics Automatically</strong> setting is off by default. If you opt in during setup or in Settings → Diagnostics, the app sends diagnostics to the developer’s server (mollu.nyabi.me) when a translation fails completely (except for missing language packs, at most once an hour) and when iOS delivers crash or hang diagnostics. You can turn this off at any time in Settings → Diagnostics.</p>
-<p>The device keeps up to 50 recent translation diagnostic records and 10 iOS diagnostic files. If you opt in, reports may include records saved before you opted in. You can delete the local records in Settings → Diagnostics → Delete Diagnostic Data.</p>
-<p>Diagnostics include the app version, device model, iOS version, language, translation and history settings (retention, lock status and glossary entry count), summaries of up to 20 recent translations (time, outcome, duration, error codes, how the app was launched, image dimensions, thermal state and Low Power Mode), and iOS diagnostic files (MetricKit, up to 1 MiB of files per report). The app does not send original text, translations, images or API keys.</p>
-<p>Cloudflare, Inc. (United States) relays the diagnostics and processes them and your IP address under the <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a>. The receiving server holds the IP address briefly in memory for rate limiting and does not save it in reports.</p>
-<p>Diagnostics are used only to fix problems and deleted promptly after resolution. The server automatically removes reports older than 55 days every day. We exclude diagnostic reports from scheduled server snapshots and offsite backups. Snapshots created before the storage change on December 24, 2026 (Korea time) may retain earlier reports for about 30 days from snapshot creation. Total retention, including these older copies, is limited to 90 days from receipt. To request deletion of a report, email the contact below with the approximate date and time and your device model. You can also use a report number from an earlier app version if you have one.</p>
-<p>Apple Translation language packs are downloaded by iOS from Apple, subject to <a href="https://www.apple.com/legal/privacy/">Apple’s Privacy Policy</a>.</p>
+<p>You can also report general bugs on <a href="https://github.com/nyabi-gh/mollu-ios/issues">GitHub Issues</a>. Do not post personal information or diagnostic reports publicly.</p>
 
-<h2>3. Permissions</h2>
-<ul>
-<li><strong>Camera</strong>: the camera is on only while the “Translate with Camera” screen is open, and only the single photo you take is used for translation. No video or audio is recorded.</li>
-<li><strong>Photo picker</strong>: only the photos you select are given to the app. The app does not read your whole library.</li>
-<li><strong>Add to Photos</strong>: a translated image is saved only when you choose to save it from the share sheet.</li>
-<li><strong>Face ID</strong>: if you lock your history, iOS handles authentication; the app never accesses biometric data.</li>
-</ul>
-
-<h2>4. Retention and deletion</h2>
-<p>Delete local history in Settings → History → Delete All History. Starting with 1.2.5, Mollu removes API keys stored in the Keychain by earlier versions on launch. If the device is locked and removal fails, the app tries again on a later launch.</p>
-
-<h2>5. Children</h2>
-<p>The app is not directed to children and does not collect children’s personal information.</p>
-
-<h2>6. Changes</h2>
-<p>If this policy changes, the updated version will be posted on this page with a new effective date.</p>
-
-<h2>7. Contact</h2>
-<p>For privacy questions, email <a href="mailto:nyabi@tb.pro">nyabi@tb.pro</a> or open an issue on <a href="https://github.com/nyabi-gh/mollu-ios/issues">GitHub Issues</a>.</p>
+<h2>11. Changes to this policy</h2>
+<p>Any changes will be posted on this page with their effective date. We will provide separate notice or seek consent where required by applicable law.</p>
+<p class="top"><a href="#top">Back to top</a></p>
 </section>
 </main>
 </body>
