@@ -53,11 +53,11 @@ dt { font-weight: 600; padding-right: 1rem; }
 <main>
 <nav id="top"><a href="#ko" lang="ko">한국어</a><a href="#en" lang="en">English</a><a href="https://nyabi-gh.github.io/mollu-ios/privacy.html">iPhone &amp; iPad</a></nav>
 <section id="ko" lang="ko" aria-labelledby="title-ko">
-<p class="meta">Mollu · Android 0.1.0</p>
+<p class="meta">Mollu · Android</p>
 <h1 id="title-ko">개인정보 처리방침</h1>
-<p class="meta">시행일 2026년 12월 24일 · Android 0.1.0</p>
+<p class="meta">시행일 2026년 12월 24일 · Android 0.1.0 / 0.1.1</p>
 
-<p>이번 개정에서는 선택형 번역 모델의 취득·삭제와 진단 보고서의 백업 제외, 개인정보 관련 요청 절차를 안내합니다.</p>
+<p>0.1.1부터 고품질 번역 모델을 앱에서 바로 받을 수 있습니다. 제6조에서 버전별 다운로드 방법과 이때 Google Play가 처리하는 정보를 안내합니다.</p>
 <h2>제1조(적용 범위)</h2>
 <p>이 방침은 Android용 Mollu(이하 “앱”)의 이용과 관련하여 처리하는 개인정보의 항목, 처리 목적 및 보유기간을 정하고, 정보주체의 권리와 그 행사 절차를 안내합니다.</p>
 <p>앱은 회원가입 없이 이용할 수 있습니다. 문자 인식과 번역은 이용자의 기기에서 이루어집니다. 화면 또는 사진의 내용, 인식한 원문, 번역문 및 용어집의 내용은 번역을 위하여 외부로 전송되지 않으며, 앱은 이들 정보를 인공지능 모델의 학습에 이용하지 않습니다.</p>
@@ -105,10 +105,11 @@ dt { font-weight: 600; padding-right: 1rem; }
 
 <h2>제6조(고품질 번역 모델의 취득 및 삭제)</h2>
 <ol>
-<li>고품질 번역은 이용자가 별도의 모델 파일을 가져오는 경우에만 활성화됩니다. 모델 파일은 앱 설치 시 제공되지 않습니다.</li>
-<li>이용자가 설정에서 다운로드를 선택하면 외부 브라우저에서 <a href="https://huggingface.co/voxnexusai/VoxNexus-MT-0.6B-GGUF">공식 배포 페이지</a>가 열립니다. 파일을 취득하는 과정에서 로그인, 약관 동의 또는 모델 제공자에 대한 계정 정보 및 연락처 제공이 요구될 수 있습니다. 해당 정보의 처리에는 <a href="https://huggingface.co/privacy">Hugging Face</a>와 <a href="https://www.voxnexus.ai/privacy">VoxNexus</a>의 개인정보 처리방침이 적용됩니다. 앱은 로그인 정보 또는 등록 내역을 제공받지 않습니다. 외부 사이트를 이용하지 않아도 기본 번역을 사용할 수 있습니다. 모델 파일을 직접 취득하거나 이용할 때에는 배포처의 이용조건을 별도로 확인해야 합니다.</li>
-<li>이용자가 모델 이용조건에 동의하고 Q4_0 GGUF 파일(약 346 MiB)을 선택하면 앱은 파일의 크기와 무결성을 확인한 후 기기 내 앱 전용 저장공간에 사본을 보관합니다. 클라우드 저장소에서 파일을 선택하면 해당 서비스가 파일을 기기로 내려받을 수 있습니다.</li>
-<li>고품질 번역을 해제하면 기본 번역 방식으로 전환되며 모델 사본은 유지됩니다. 설정에서 ‘고품질 모델 삭제’를 선택하면 앱에 보관된 사본이 삭제됩니다. 다운로드한 원본 파일과 번역 기록은 각각 파일 관리자와 앱의 기록 메뉴에서 삭제할 수 있습니다.</li>
+<li>고품질 번역은 선택 기능입니다. 최초 설치 시 모델을 내려받지 않으며 모델을 받지 않아도 기본 번역을 사용할 수 있습니다.</li>
+<li><strong>0.1.1</strong>에서 ‘동의하고 다운로드’를 누르면 Google Play가 모델을 주문형 팩으로 전송합니다. Hugging Face 계정은 필요하지 않습니다. <a href="https://developer.android.com/guide/playcore/asset-delivery?hl=ko">Google Play의 안내</a>에 따르면 기기에 맞는 팩을 전달하고 업데이트 후 설치 상태를 유지하기 위해 기기 메타데이터와 앱 버전을 수집합니다. 이 과정에는 <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a>이 적용됩니다. 앱은 모델 다운로드를 위해 화면, 사진, 원문 또는 번역문을 전송하지 않습니다.</li>
+<li><strong>0.1.0</strong>에서 다운로드를 선택하면 외부 브라우저에서 <a href="https://huggingface.co/voxnexusai/VoxNexus-MT-0.6B-GGUF">공식 배포 페이지</a>가 열립니다. 파일을 취득하는 과정에서 로그인, 약관 동의 또는 모델 제공자에 대한 계정 정보 및 연락처 제공이 요구될 수 있습니다. 해당 정보의 처리에는 <a href="https://huggingface.co/privacy">Hugging Face</a>와 <a href="https://www.voxnexus.ai/privacy">VoxNexus</a>의 개인정보 처리방침이 적용됩니다. 앱은 로그인 정보 또는 등록 내역을 제공받지 않습니다. 외부 사이트를 이용하지 않아도 기본 번역을 사용할 수 있습니다. 모델 파일을 직접 취득하거나 이용할 때에는 배포처의 이용조건을 별도로 확인해야 합니다.</li>
+<li>앱은 이용자가 모델 이용조건에 동의한 뒤 내려받거나 직접 가져온 Q4_0 GGUF 파일(약 346 MiB)의 크기와 무결성을 확인하고 앱 전용 저장공간에 저장합니다. Google Play로 받은 경우 검증을 마친 뒤 임시 팩의 삭제를 요청합니다. 클라우드 저장소에서 파일을 선택하면 해당 서비스가 파일을 기기로 내려받을 수 있습니다.</li>
+<li>고품질 번역을 해제하면 기본 번역 방식으로 전환되며 모델 사본은 유지됩니다. 설정에서 ‘고품질 모델 삭제’를 선택하면 앱에 보관된 사본이 삭제됩니다. 직접 가져온 원본 파일과 번역 기록은 각각 파일 관리자와 앱의 기록 메뉴에서 삭제할 수 있습니다.</li>
 </ol>
 
 <h2>제7조(개인정보의 제3자 제공 및 이용자의 외부 전송)</h2>
@@ -144,11 +145,11 @@ dt { font-weight: 600; padding-right: 1rem; }
 </section>
 
 <section id="en" lang="en" aria-labelledby="title-en">
-<p class="meta">Mollu · Android 0.1.0</p>
+<p class="meta">Mollu · Android</p>
 <h1 id="title-en">Privacy Policy</h1>
-<p class="meta">Effective December 24, 2026 · Android 0.1.0</p>
+<p class="meta">Effective December 24, 2026 · Android 0.1.0 / 0.1.1</p>
 
-<p>This update explains how to obtain and remove the optional model, which diagnostic reports are excluded from backups, and how to make privacy requests.</p>
+<p>Starting in 0.1.1, you can download the optional translation model in the App. Section 6 describes both download methods and the information Google Play processes.</p>
 <h2>1. Scope</h2>
 <p>This policy describes the personal data processed when you use Mollu for Android (the “App”), the purposes and duration of that processing, and how to exercise your rights.</p>
 <p>You can use the App without an account. Text recognition and translation take place on your device. The App does not transmit the contents of your screen or photos, recognized text, translations or glossary entries to external servers for translation or use them to train AI models.</p>
@@ -196,10 +197,11 @@ dt { font-weight: 600; padding-right: 1rem; }
 
 <h2>6. Obtaining and removing the optional translation model</h2>
 <ol>
-<li>High-quality translation requires a model file that you import separately. The model is not included when you install the App.</li>
-<li>The download option opens the <a href="https://huggingface.co/voxnexusai/VoxNexus-MT-0.6B-GGUF">official distribution page</a> in an external browser. Access may require signing in, accepting terms, or sharing account and contact details with the model provider. The privacy policies of <a href="https://huggingface.co/privacy">Hugging Face</a> and <a href="https://www.voxnexus.ai/privacy">VoxNexus</a> govern this process. The App does not receive login credentials or registration details. You can use default translation without visiting the external site. Check the distributor’s terms before obtaining or using a standalone model file.</li>
-<li>After you accept the model terms and select the Q4_0 GGUF file (approximately 346 MiB), the App verifies its size and integrity and keeps a copy in private storage on your device. If you select a cloud file, the storage provider may download it to your device.</li>
-<li>Turning off high-quality translation restores the default translator and retains the copy. “Delete high-quality model” in Settings removes only the App’s copy. You can remove the original download in your file manager and translation records in History.</li>
+<li>The high-quality model is optional. It is not downloaded at initial installation. Default translation works without it.</li>
+<li>In <strong>0.1.1</strong>, selecting “Agree and download” requests an on-demand model pack from Google Play. No Hugging Face account is needed. According to the <a href="https://developer.android.com/guide/playcore/asset-delivery">Google Play disclosures</a>, Google Play collects device metadata and the app version to deliver the appropriate pack and preserve installed packs across updates. The <a href="https://policies.google.com/privacy">Google Privacy Policy</a> applies. The App does not send screen contents, photos, source text or translations to download the model.</li>
+<li>In <strong>0.1.0</strong>, the download option opens the <a href="https://huggingface.co/voxnexusai/VoxNexus-MT-0.6B-GGUF">official distribution page</a> in an external browser. Access may require signing in, accepting terms, or sharing account and contact details with the model provider. The privacy policies of <a href="https://huggingface.co/privacy">Hugging Face</a> and <a href="https://www.voxnexus.ai/privacy">VoxNexus</a> govern this process. The App does not receive login credentials or registration details. You can use default translation without visiting the external site. Check the distributor’s terms before obtaining or using a standalone model file.</li>
+<li>After you accept the model terms, the App verifies the size and integrity of the downloaded or manually imported Q4_0 GGUF file (approximately 346 MiB) and stores it in private storage on your device. For Google Play downloads, it requests removal of the temporary pack after verification. If you select a cloud file, the storage provider may download it to your device.</li>
+<li>Turning off high-quality translation restores the default translator and retains the copy. “Delete high-quality model” in Settings removes only the App’s copy. You can remove a manually imported original in your file manager and translation records in History.</li>
 </ol>
 
 <h2>7. Disclosures and transfers you initiate</h2>
