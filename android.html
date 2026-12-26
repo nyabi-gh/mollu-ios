@@ -26,6 +26,8 @@ p, ol, ul { margin: 0 0 .7rem; }
 ol, ul { padding-inline-start: 1.45rem; }
 li + li { margin-top: .35rem; }
 .meta { color: var(--muted); font-size: .91rem; margin: 0; }
+.meta span { white-space: nowrap; }
+.meta + p, li > p:first-of-type { margin-top: .7rem; }
 dl { border-block: 1px solid var(--line); margin: .7rem 0; padding: .25rem 0; display: grid; grid-template-columns: minmax(7.75rem, 25%) 1fr; }
 dt, dd { padding: .5rem 0; margin: 0; }
 dt { font-weight: 600; padding-right: 1rem; }
@@ -55,9 +57,9 @@ dt { font-weight: 600; padding-right: 1rem; }
 <section id="ko" lang="ko" aria-labelledby="title-ko">
 <p class="meta">Mollu · Android</p>
 <h1 id="title-ko">개인정보 처리방침</h1>
-<p class="meta">시행일 2026년 12월 24일 · Android 0.1.0 / 0.1.1</p>
+<p class="meta">시행일 2026년 12월 26일 · <span>Android 0.1.0–0.2.0</span></p>
 
-<p>0.1.1부터 고품질 번역 모델을 앱에서 바로 받을 수 있습니다. 제6조에서 버전별 다운로드 방법과 이때 Google Play가 처리하는 정보를 안내합니다.</p>
+<p>0.2.0에서 ‘정지 화면 미리 번역’을 켜면 번역을 요청하지 않은 화면도 기기에서 처리할 수 있습니다. 이 기능은 기본적으로 꺼져 있습니다. 제3조에서 화면을 읽는 시점과 중지 방법을, 제5조에서 빠른 인식에 사용하는 Google ML Kit의 정보 처리를 안내합니다.</p>
 <h2>제1조(적용 범위)</h2>
 <p>이 방침은 Android용 Mollu(이하 “앱”)의 이용과 관련하여 처리하는 개인정보의 항목, 처리 목적 및 보유기간을 정하고, 정보주체의 권리와 그 행사 절차를 안내합니다.</p>
 <p>앱은 회원가입 없이 이용할 수 있습니다. 문자 인식과 번역은 이용자의 기기에서 이루어집니다. 화면 또는 사진의 내용, 인식한 원문, 번역문 및 용어집의 내용은 번역을 위하여 외부로 전송되지 않으며, 앱은 이들 정보를 인공지능 모델의 학습에 이용하지 않습니다.</p>
@@ -76,7 +78,9 @@ dt { font-weight: 600; padding-right: 1rem; }
 
 <h2>제3조(화면 공유 및 접근 권한)</h2>
 <ol>
-<li>앱은 이용자가 Android의 화면 공유 요청을 승인한 경우에만 공유를 시작합니다. 이용자가 번역 버튼 또는 바로가기를 실행하면 해당 시점의 화면을 처리합니다. 화면에 표시된 제3자의 정보나 민감한 내용도 처리 대상에 포함될 수 있습니다. 음성을 수집하거나 화면을 동영상으로 저장하지 않습니다.</li>
+<li>앱은 이용자가 Android의 화면 공유 요청을 승인한 경우에만 공유를 시작합니다. 기본적으로 이용자가 번역 버튼이나 바로가기를 사용할 때 해당 시점의 화면을 처리합니다. 화면에는 알림, 본인이나 다른 사람의 개인정보 또는 민감한 내용이 포함될 수 있습니다. 앱은 음성을 수집하거나 화면을 동영상으로 저장하지 않습니다.
+<p>0.2.0부터 설정에서 ‘정지 화면 미리 번역’에 동의하고 기능을 켜면 번역 대기 시간을 줄이기 위해 공유 중 화면이 잠시 멈출 때마다 기기에서 글자를 인식하고 번역할 수 있습니다. 이용자가 번역을 요청하지 않은 화면도 포함됩니다. 미리 처리한 화면과 결과는 기기 메모리에만 두며, 번역을 요청하기 전에는 앱의 번역 기록이나 진단 기록에 추가하지 않습니다.</p>
+<p>미리 번역은 기본 번역에서만 작동합니다. 설정에서 이 기능을 끄거나 화면 공유를 종료하면 중지됩니다. ‘모델 미리 준비’는 별도 기능으로, 공유 화면 대신 예제 문구를 사용합니다.</p></li>
 <li>‘다른 앱 위에 표시’ 권한은 번역 버튼과 결과를 표시하는 데, 알림 권한은 공유 상태와 종료 기능을 제공하는 데 사용합니다. 앱, 알림 또는 Android의 화면 공유 제어 메뉴에서 공유를 종료할 수 있습니다. 기기의 화면이 꺼지면 공유가 종료되며, 다음 공유를 시작하려면 다시 동의해야 합니다. 화면 공유를 허용하지 않아도 사진 번역을 이용할 수 있습니다.</li>
 <li>번역 기록 열람 시 본인 인증은 Android가 수행합니다. 앱은 생체정보나 기기 잠금 비밀번호를 제공받지 않습니다.</li>
 </ol>
@@ -98,15 +102,15 @@ dt { font-weight: 600; padding-right: 1rem; }
 <h2>제5조(외부 서비스의 이용 및 국외 처리)</h2>
 <h3>1. 진단정보 전송 업무의 위탁</h3>
 <p>진단 보고서의 전송과 네트워크 보호를 위하여 Cloudflare, Inc.(미국, <a href="mailto:privacyquestions@cloudflare.com">privacyquestions@cloudflare.com</a>)의 서비스를 이용합니다. 보고서를 전송할 때마다 제4조의 진단정보와 접속 IP 주소가 HTTPS를 통하여 Cloudflare의 네트워크에서 처리되며, 이 과정에서 국외 처리가 이루어질 수 있습니다. Cloudflare가 처리하는 네트워크 정보의 범위와 보유 기준은 <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare 개인정보 처리방침</a>에서 확인할 수 있습니다. 자동 전송을 거부하거나 해제하면 이 경로로 진단정보를 전송하지 않습니다. 번역 기능은 계속 이용할 수 있습니다.</p>
-<h3>2. 언어 감지 및 기본 번역 서비스</h3>
-<p>앱은 Google ML Kit를 이용하여 언어를 감지하고 기본 번역 기능(<a href="https://cloud.google.com/translate">Google 번역</a>)을 제공합니다. 처음 사용하는 언어는 언어팩 다운로드가 필요할 수 있습니다. 고품질 번역을 이용하는 경우에도 언어 감지 기능은 사용될 수 있습니다.</p>
-<p>Google은 서비스 진단, 이용 통계 분석 및 모델 관리를 위하여 기기 및 앱 정보, 설치 식별자, 감지된 언어, 번역 출발·도착 언어, 기능 이용량 및 처리 시간 등을 자동으로 수집할 수 있습니다. 이 정보는 Google 서버로 전송되며 국외에서 처리될 수 있습니다. Google의 설명에 따르면 원격 설정 진단에는 Firebase Remote Config와 Firebase Installations가 사용됩니다. 제4조의 진단정보 전송 설정은 Google의 정보 처리에 적용되지 않습니다.</p>
+<h3>2. 문자 인식, 언어 감지 및 기본 번역 서비스</h3>
+<p>앱은 Google ML Kit를 이용하여 언어를 감지하고 기본 번역 기능(<a href="https://cloud.google.com/translate">Google 번역</a>)을 제공합니다. 0.2.0부터 빠른 인식에도 ML Kit를 사용합니다. 이미지와 문자의 인식 및 번역은 기기에서 처리됩니다. 처음 사용하는 언어는 언어팩 다운로드가 필요할 수 있습니다. 고품질 번역을 이용하는 경우에도 빠른 인식과 언어 감지 기능은 사용될 수 있습니다.</p>
+<p>Google은 서비스 진단, 이용 통계 분석 및 모델 관리를 위하여 기기 및 앱 정보, 설치 식별자, 이미지 형식·해상도 등 처리 설정, 입출력 크기, 감지된 언어, 번역 출발·도착 언어, 기능 이용량과 처리 시간, 오류 코드 등을 자동으로 수집할 수 있습니다. 미리 번역을 사용할 때도 이 정보가 Google 서버로 전송되어 국외에서 처리될 수 있습니다. Google의 설명에 따르면 원격 설정 진단에는 Firebase Remote Config와 Firebase Installations가 사용됩니다. 제4조의 진단정보 전송 설정은 Google의 정보 처리에 적용되지 않습니다.</p>
 <p>세부 항목과 처리 기준은 <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit 정보 공개 문서</a>, <a href="https://firebase.google.com/docs/android/play-data-disclosure">Firebase 정보 공개 문서</a> 및 <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a>에 따릅니다.</p>
 
 <h2>제6조(고품질 번역 모델의 취득 및 삭제)</h2>
 <ol>
 <li>고품질 번역은 선택 기능입니다. 최초 설치 시 모델을 내려받지 않으며 모델을 받지 않아도 기본 번역을 사용할 수 있습니다.</li>
-<li><strong>0.1.1</strong>에서 ‘동의하고 다운로드’를 누르면 Google Play가 모델을 주문형 팩으로 전송합니다. Hugging Face 계정은 필요하지 않습니다. <a href="https://developer.android.com/guide/playcore/asset-delivery?hl=ko">Google Play의 안내</a>에 따르면 기기에 맞는 팩을 전달하고 업데이트 후 설치 상태를 유지하기 위해 기기 메타데이터와 앱 버전을 수집합니다. 이 과정에는 <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a>이 적용됩니다. 앱은 모델 다운로드를 위해 화면, 사진, 원문 또는 번역문을 전송하지 않습니다.</li>
+<li><strong>0.1.1부터</strong> ‘동의하고 다운로드’를 누르면 Google Play가 모델을 주문형 팩으로 전송합니다. Hugging Face 계정은 필요하지 않습니다. <a href="https://developer.android.com/guide/playcore/asset-delivery?hl=ko">Google Play의 안내</a>에 따르면 기기에 맞는 팩을 전달하고 업데이트 후 설치 상태를 유지하기 위해 기기 메타데이터와 앱 버전을 수집합니다. 이 과정에는 <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a>이 적용됩니다. 앱은 모델 다운로드를 위해 화면, 사진, 원문 또는 번역문을 전송하지 않습니다.</li>
 <li><strong>0.1.0</strong>에서 다운로드를 선택하면 외부 브라우저에서 <a href="https://huggingface.co/voxnexusai/VoxNexus-MT-0.6B-GGUF">공식 배포 페이지</a>가 열립니다. 파일을 취득하는 과정에서 로그인, 약관 동의 또는 모델 제공자에 대한 계정 정보 및 연락처 제공이 요구될 수 있습니다. 해당 정보의 처리에는 <a href="https://huggingface.co/privacy">Hugging Face</a>와 <a href="https://www.voxnexus.ai/privacy">VoxNexus</a>의 개인정보 처리방침이 적용됩니다. 앱은 로그인 정보 또는 등록 내역을 제공받지 않습니다. 외부 사이트를 이용하지 않아도 기본 번역을 사용할 수 있습니다. 모델 파일을 직접 취득하거나 이용할 때에는 배포처의 이용조건을 별도로 확인해야 합니다.</li>
 <li>앱은 이용자가 모델 이용조건에 동의한 뒤 내려받거나 직접 가져온 Q4_0 GGUF 파일(약 346 MiB)의 크기와 무결성을 확인하고 앱 전용 저장공간에 저장합니다. Google Play로 받은 경우 검증을 마친 뒤 임시 팩의 삭제를 요청합니다. 클라우드 저장소에서 파일을 선택하면 해당 서비스가 파일을 기기로 내려받을 수 있습니다.</li>
 <li>고품질 번역을 해제하면 기본 번역 방식으로 전환되며 모델 사본은 유지됩니다. 설정에서 ‘고품질 모델 삭제’를 선택하면 앱에 보관된 사본이 삭제됩니다. 직접 가져온 원본 파일과 번역 기록은 각각 파일 관리자와 앱의 기록 메뉴에서 삭제할 수 있습니다.</li>
@@ -147,9 +151,9 @@ dt { font-weight: 600; padding-right: 1rem; }
 <section id="en" lang="en" aria-labelledby="title-en">
 <p class="meta">Mollu · Android</p>
 <h1 id="title-en">Privacy Policy</h1>
-<p class="meta">Effective December 24, 2026 · Android 0.1.0 / 0.1.1</p>
+<p class="meta">Effective December 26, 2026 · <span>Android 0.1.0–0.2.0</span></p>
 
-<p>Starting in 0.1.1, you can download the optional translation model in the App. Section 6 describes both download methods and the information Google Play processes.</p>
+<p>In 0.2.0, enabling “Pretranslate still screens” lets the App process screens on your device even if you never request a translation. This option is off by default. Section 3 explains when the App reads your screen and how to stop it. Section 5 describes how Google ML Kit handles data for fast recognition.</p>
 <h2>1. Scope</h2>
 <p>This policy describes the personal data processed when you use Mollu for Android (the “App”), the purposes and duration of that processing, and how to exercise your rights.</p>
 <p>You can use the App without an account. Text recognition and translation take place on your device. The App does not transmit the contents of your screen or photos, recognized text, translations or glossary entries to external servers for translation or use them to train AI models.</p>
@@ -168,7 +172,9 @@ dt { font-weight: 600; padding-right: 1rem; }
 
 <h2>3. Screen sharing and permissions</h2>
 <ol>
-<li>Sharing starts only with your permission through Android. The App processes the current screen when you use the translation button or shortcut. The screen may include sensitive information or information about other people. The App does not collect audio or save video recordings.</li>
+<li>Sharing starts only with your permission through Android. By default, the App processes the current screen when you use the translation button or shortcut. The screen may include notifications, personal information about you or others, or sensitive content. The App does not collect audio or save video recordings.
+<p>Starting in 0.2.0, you can opt in to “Pretranslate still screens” in Settings. To reduce waiting time, the App may then recognize and translate text on your device whenever the shared screen stops changing, even if you never request a translation. The App keeps these previews in device memory only. It does not add them to Mollu history or diagnostic records until you request a translation.</p>
+<p>Pretranslation works only with standard translation. Turn the option off in Settings or end screen sharing to stop it. The separate model warm-up option uses sample text instead of your shared screen.</p></li>
 <li>The permission to display over other apps allows the App to display the translation button and results. Notifications indicate when sharing is active and let you stop it. You can end sharing in the App, through the notification or using Android’s screen sharing controls. Sharing ends when the display turns off. Each new session requires your consent. Photo translation remains available if you decline screen sharing.</li>
 <li>Android authenticates access to locked history. The App does not receive your biometric data or device passcode.</li>
 </ol>
@@ -190,15 +196,15 @@ dt { font-weight: 600; padding-right: 1rem; }
 <h2>5. External services and international processing</h2>
 <h3>5.1 Diagnostic reporting</h3>
 <p>Cloudflare, Inc. (United States, <a href="mailto:privacyquestions@cloudflare.com">privacyquestions@cloudflare.com</a>) provides network security and transmission services. Each report travels over HTTPS. Cloudflare processes the information described in section 4 and the connecting IP address on its network. This may involve processing outside your country. The <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare privacy policy</a> describes its handling and retention of network data. Declining or turning off automatic reporting prevents further reports through this channel. You can still translate.</p>
-<h3>5.2 Language identification and default translation</h3>
-<p>The App uses Google ML Kit to identify languages and provide the default translation service (<a href="https://cloud.google.com/translate">Google Translate</a>). New languages may require a language pack download. Language identification may also be used in high-quality mode.</p>
-<p>For diagnostics, usage analytics and model management, Google may automatically collect device and app information, installation identifiers, detected languages, source and target languages, usage and processing times. These data are sent to Google servers and may be processed outside your country. Google states that it uses Firebase Remote Config and Firebase Installations for remote configuration diagnostics. Your choice under section 4 does not control Google’s processing.</p>
+<h3>5.2 Text recognition, language identification and default translation</h3>
+<p>The App uses Google ML Kit to identify languages and provide the default translation service (<a href="https://cloud.google.com/translate">Google Translate</a>). Starting in 0.2.0, fast text recognition also uses ML Kit. The App processes images, recognized text and translations on your device. New languages may require a language pack download. Fast recognition and language identification may also be used in high-quality mode.</p>
+<p>For diagnostics, usage analytics and model management, Google may automatically collect device and app information, installation identifiers, settings such as image format and resolution, input and output sizes, detected languages, source and target languages, usage, processing times and error codes. These data may be sent to Google servers and processed outside your country, including during pretranslation. Google states that it uses Firebase Remote Config and Firebase Installations for remote configuration diagnostics. Your choice under section 4 does not control Google’s processing.</p>
 <p>For details, see the <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit disclosures</a>, <a href="https://firebase.google.com/docs/android/play-data-disclosure">Firebase disclosures</a> and <a href="https://policies.google.com/privacy">Google privacy policy</a>.</p>
 
 <h2>6. Obtaining and removing the optional translation model</h2>
 <ol>
 <li>The high-quality model is optional. It is not downloaded at initial installation. Default translation works without it.</li>
-<li>In <strong>0.1.1</strong>, selecting “Agree and download” requests an on-demand model pack from Google Play. No Hugging Face account is needed. According to the <a href="https://developer.android.com/guide/playcore/asset-delivery">Google Play disclosures</a>, Google Play collects device metadata and the app version to deliver the appropriate pack and preserve installed packs across updates. The <a href="https://policies.google.com/privacy">Google Privacy Policy</a> applies. The App does not send screen contents, photos, source text or translations to download the model.</li>
+<li>Starting in <strong>0.1.1</strong>, selecting “Agree and download” requests an on-demand model pack from Google Play. No Hugging Face account is needed. According to the <a href="https://developer.android.com/guide/playcore/asset-delivery">Google Play disclosures</a>, Google Play collects device metadata and the app version to deliver the appropriate pack and preserve installed packs across updates. The <a href="https://policies.google.com/privacy">Google Privacy Policy</a> applies. The App does not send screen contents, photos, source text or translations to download the model.</li>
 <li>In <strong>0.1.0</strong>, the download option opens the <a href="https://huggingface.co/voxnexusai/VoxNexus-MT-0.6B-GGUF">official distribution page</a> in an external browser. Access may require signing in, accepting terms, or sharing account and contact details with the model provider. The privacy policies of <a href="https://huggingface.co/privacy">Hugging Face</a> and <a href="https://www.voxnexus.ai/privacy">VoxNexus</a> govern this process. The App does not receive login credentials or registration details. You can use default translation without visiting the external site. Check the distributor’s terms before obtaining or using a standalone model file.</li>
 <li>After you accept the model terms, the App verifies the size and integrity of the downloaded or manually imported Q4_0 GGUF file (approximately 346 MiB) and stores it in private storage on your device. For Google Play downloads, it requests removal of the temporary pack after verification. If you select a cloud file, the storage provider may download it to your device.</li>
 <li>Turning off high-quality translation restores the default translator and retains the copy. “Delete high-quality model” in Settings removes only the App’s copy. You can remove a manually imported original in your file manager and translation records in History.</li>
